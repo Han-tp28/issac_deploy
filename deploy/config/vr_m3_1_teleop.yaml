@@ -1,0 +1,14 @@
+# vr_m3_1 teleoperation (MOSAIC GMT policy) in MuJoCo.
+# 1) On the teleop PC:  cd ~/MOSAIC-teleop && bash teleop_vr.sh   (--robot vr_m3_1)
+# 2) Here:              python run.py --config-name vr_m3_1_teleop
+# The motion npz below is only a placeholder; the live reference comes from LCM.
+defaults:
+  - _self_
+  - robot: vr_m3_1_27dof_teleop
+  - obs: mosaic
+  - sim: mujoco
+  - env: mosaic
+  - agent: mosaic
+  - mimic: vr_m3_1
+
+device: cpu

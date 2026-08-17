@@ -1,0 +1,24 @@
+# Policy runs at 50 Hz (step_dt 0.02) = low_dt 0.005 * decimation 4.
+low_dt: 0.005
+decimation: 4
+obs_clip_value: 1000
+action_scale: 1.0
+action_clip_value: 10000.0
+# Real-robot effort limits (MOSAIC robots/vr_m3_1.py), sim joint order.
+torque_clip_value: [
+  360, 360, 130, 360, 120, 120,
+  360, 360, 130, 360, 120, 120,
+  102,
+  66, 66, 34, 34, 11, 11, 11,
+  66, 66, 34, 34, 11, 11, 11,
+]
+
+use_residual: False
+residual_joint_indices: []
+is_mosaic: True
+update_with_fk: True
+use_teleop: False
+
+reset_heading_on_start: true
+viewer: True
+real_time: True

@@ -1,0 +1,12 @@
+# vr_m3_1 motion tracking (MOSAIC GMT policy) in MuJoCo.
+# Run: python run.py --config-name vr_m3_1
+defaults:
+  - _self_
+  - robot: vr_m3_1_27dof
+  - obs: mosaic
+  - sim: mujoco
+  - env: mosaic
+  - agent: mosaic
+  - mimic: vr_m3_1
+
+device: cpu
